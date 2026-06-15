@@ -1,0 +1,24 @@
+/* ===== FOOTER — hover colorido nos ícones ===== */
+
+/* Instagram: gradiente pink/laranja */
+footer a:has(.bi-instagram):hover {
+  color: #E1306C !important;
+  transition: color 0.3s ease;
+}
+
+/* GitHub: branco brilhante / cinza claro */
+footer a:has(.bi-github):hover {
+  color: #c9d1d9 !important;
+  transition: color 0.3s ease;
+}
+
+/* WhatsApp: verde característico */
+footer a:has(.bi-whatsapp):hover {
+  color: #25D366 !important;
+  transition: color 0.3s ease;
+}
+
+/* Transição suave para o estado normal também */
+footer a {
+  transition: color 0.3s ease;
+}
